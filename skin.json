@@ -1,0 +1,10 @@
+{
+  "format": "minecraft-skin-editor",
+  "version": 1,
+  "model": "classic",
+  "size": [64, 64],
+  "shading": {
+    "enabled": true,
+    "intensity": 0.3
+  }
+}
